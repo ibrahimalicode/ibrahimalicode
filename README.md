@@ -2,8 +2,8 @@
 
 🚀 Software Engineer | UAV / Aerospace Systems | Full-Stack Developer  
 📍 Turkey 🇹🇷 | Ethiopia 🇪🇹  
-📧 ibrahim@liwasoft.com  
-🌐 https://liwasoft.com  
+📧 ibrahimalicode@gmail.com  
+🌐 https://ibrahimali.net  
 
 ---
 
@@ -130,6 +130,6 @@ Public repositories mostly contain:
 
 - 📧 **Email:** ibrahim@liwasoft.com  
 - 💼 **LinkedIn:** (add your profile link)  
-- 🌐 **Website:** https://liwasoft.com  
+- 🌐 **Website:** https://ibrahimali.net  
 
 > *“I believe strong systems are built by people who understand both software and reality.”*
